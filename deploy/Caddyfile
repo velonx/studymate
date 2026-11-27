@@ -1,0 +1,7 @@
+# Automatic HTTPS (Let's Encrypt) in front of the web container.
+# Set STUDYMATE_DOMAIN in .env and point the domain's DNS A/AAAA record at this server.
+{$STUDYMATE_DOMAIN} {
+    encode zstd gzip
+    header Strict-Transport-Security "max-age=31536000; includeSubDomains"
+    reverse_proxy web:80
+}

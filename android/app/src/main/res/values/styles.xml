@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The launcher hands straight over to the web app, so this window is never really seen. -->
+    <style name="Theme.StudyMate" parent="android:Theme.Translucent.NoTitleBar" />
+</resources>

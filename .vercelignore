@@ -1,0 +1,15 @@
+# Keeps the upload small and keeps secrets and local data out when deploying with the Vercel CLI.
+# (With the GitHub integration Vercel builds from the repository, which already excludes these.)
+node_modules
+.venv
+__pycache__
+*.pyc
+*.db
+.env
+.env.*
+!.env.example
+!.env.vercel.example
+android
+deploy
+backups
+.pytest_cache

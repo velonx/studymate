@@ -1,0 +1,23 @@
+{
+  "id": "/",
+  "name": "StudyMate",
+  "short_name": "StudyMate",
+  "description": "Plan your studies, track progress and revise smarter.",
+  "start_url": "/dashboard",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ECECEC",
+  "theme_color": "#FFD66B",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "Today's tasks", "url": "/calendar", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
+    { "name": "New note", "url": "/notes", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.db
+.env
+.env.*
+!.env.example
+!.env.production.example
+!.env.vercel.example
+.DS_Store
+
+# Backups and production secrets
+backups/
+deploy/.env
+*.before-restore
+
+# Local tooling
+.vercel/
+.pytest_cache/
+*.log

@@ -1,0 +1,84 @@
+// StudyMate for Android: a Trusted Web Activity that opens https://<host><startPath>
+// full-screen. Every value comes from ../twa.config.json so there's one place to edit.
+import groovy.json.JsonSlurper
+
+plugins {
+    id "com.android.application"
+}
+
+def twa = new JsonSlurper().parse(rootProject.file("twa.config.json"))
+def siteUrl = "https://${twa.host}"
+// Statement the app makes back to the website (the website's half is assetlinks.json).
+def assetStatements = """[{ "relation": ["delegate_permission/common.handle_all_urls"], "target": { "namespace": "web", "site": "${siteUrl}" } }]"""
+
+android {
+    // Code lives under a neutral namespace: "in" is a reserved word in Java/Kotlin, so the
+    // public application ID (in.studymate.app) can't double as a source package.
+    namespace = "app.studymate.twa"
+    compileSdk = 36
+
+    defaultConfig {
+        applicationId = twa.packageId
+        minSdk = 24
+        targetSdk = 36
+        versionCode = twa.versionCode
+        versionName = twa.versionName
+
+        manifestPlaceholders = [
+            hostName  : twa.host,
+            defaultUrl: siteUrl + twa.startPath,
+            launcherName: twa.launcherName,
+        ]
+        resValue "string", "app_name", twa.appName
+        resValue "string", "asset_statements", assetStatements.replace('"', '\\"')
+        resValue "color", "themeColor", twa.themeColor
+        resValue "color", "navigationColor", twa.navigationColor
+        resValue "color", "backgroundColor", twa.backgroundColor
+    }
+
+    // Release signing reads your upload key from environment variables, so no secret is
+    // ever written into the project. See PLAY_STORE.md.
+    signingConfigs {
+        release {
+            def keystore = System.getenv("STUDYMATE_KEYSTORE")
+            if (keystore) {
+                storeFile = file(keystore)
+                storePassword = System.getenv("STUDYMATE_KEYSTORE_PASSWORD")
+                keyAlias = System.getenv("STUDYMATE_KEY_ALIAS") ?: "upload"
+                keyPassword = System.getenv("STUDYMATE_KEY_PASSWORD") ?: System.getenv("STUDYMATE_KEYSTORE_PASSWORD")
+            }
+        }
+    }
+
+    buildTypes {
+        debug {
+            // Test against a local server before the site is live, e.g.
+            //   STUDYMATE_DEV_URL=http://localhost:5173/dashboard ./gradlew installDebug  (plus: adb reverse tcp:5173 tcp:5173)
+            // It opens with a browser bar (unverified), which is expected for local testing.
+            def devUrl = System.getenv("STUDYMATE_DEV_URL")
+            if (devUrl) manifestPlaceholders += [defaultUrl: devUrl]
+        }
+        release {
+            minifyEnabled = false
+            if (System.getenv("STUDYMATE_KEYSTORE")) signingConfig = signingConfigs.release
+        }
+    }
+
+    buildFeatures {
+        resValues = true
+    }
+}
+
+dependencies {
+    implementation "com.google.androidbrowserhelper:androidbrowserhelper:2.7.4"
+}
+
+// Fail early instead of shipping an app that points at the wrong place.
+tasks.register("checkTwaConfig") {
+    doLast {
+        if (!(twa.packageId ==~ /^[a-z][a-z0-9_]*(\.[a-z][a-z0-9_]*)+$/)) throw new GradleException("packageId '${twa.packageId}' is not a valid Android application ID")
+        if (!(twa.host ==~ /^[a-z0-9.-]+\.[a-z]{2,}$/)) throw new GradleException("host '${twa.host}' must be a plain domain like studymate.velonx.in")
+        if (!twa.startPath.startsWith("/")) throw new GradleException("startPath must start with /")
+    }
+}
+preBuild.dependsOn("checkTwaConfig")

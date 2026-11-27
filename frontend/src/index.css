@@ -1,0 +1,184 @@
+@import "tailwindcss";
+
+/* ── Design tokens ─────────────────────────────────────────────
+   Every theme sets the same variables; components only ever use
+   the semantic names below, so a theme can't break a layout. */
+:root,
+[data-theme="sunny"] {
+  --backdrop: #ececec;
+  --surface: #ffffff;
+  --ink: #1e1e1e;
+  --muted: #6b6760;
+  --line: #1e1e1e;
+  --hairline: #e6e1d6;
+  --accent: #e8730c;
+  --accent-strong: #b9560a;
+  --on-accent: #ffffff;
+  --tint-cream: #fff1c9;
+  --tint-sky: #dcebff;
+  --tint-sun: #ffd66b;
+  --tint-rose: #ffc9c4;
+  --tint-peach: #fbd9b4;
+  --panel: #fff4d6;
+  --nav-active: #ffe7a8;
+  --font-display: "Outfit", "Inter", system-ui, sans-serif;
+  color-scheme: light;
+}
+
+[data-theme="paper"] {
+  --backdrop: #e9dfc9;
+  --surface: #fff9ee;
+  --ink: #302d27;
+  --muted: #7a7266;
+  --line: #302d27;
+  --hairline: #e4d9c2;
+  --accent: #c56c38;
+  --accent-strong: #9d5229;
+  --tint-cream: #f5ecd9;
+  --tint-sky: #dfe7ec;
+  --tint-sun: #f2dfae;
+  --tint-rose: #f0d3c4;
+  --tint-peach: #ecd8bd;
+  --panel: #f5ecd9;
+  --nav-active: #ecdcb8;
+  --font-display: "Patrick Hand", "Outfit", cursive;
+}
+
+[data-theme="minimal"] {
+  --backdrop: #f2f3f5;
+  --surface: #ffffff;
+  --ink: #17191c;
+  --muted: #6b7079;
+  --line: #d5d8de;
+  --hairline: #eceef1;
+  --accent: #2f6fed;
+  --accent-strong: #1f54c0;
+  --tint-cream: #f6f7f9;
+  --tint-sky: #eef3fe;
+  --tint-sun: #f6f7f9;
+  --tint-rose: #f6f7f9;
+  --tint-peach: #eef3fe;
+  --panel: #f6f7f9;
+  --nav-active: #eef3fe;
+}
+
+[data-theme="pastel"] {
+  --backdrop: #f1ecf7;
+  --surface: #fffdfd;
+  --ink: #2d2a3e;
+  --muted: #706b85;
+  --line: #2d2a3e;
+  --hairline: #ece6f3;
+  --accent: #8b6cf0;
+  --accent-strong: #6c4fd4;
+  --tint-cream: #fff3d9;
+  --tint-sky: #dff1ff;
+  --tint-sun: #e6dcff;
+  --tint-rose: #ffdbe7;
+  --tint-peach: #d9f5e6;
+  --panel: #f6f0ff;
+  --nav-active: #e6dcff;
+}
+
+[data-theme="dark_focus"] {
+  --backdrop: #0e0f11;
+  --surface: #17191c;
+  --ink: #ecebe7;
+  --muted: #9a978f;
+  --line: #3a3d42;
+  --hairline: #26292d;
+  --accent: #f08a2c;
+  --accent-strong: #ffa65a;
+  --on-accent: #17191c;
+  --tint-cream: #22241f;
+  --tint-sky: #1d2430;
+  --tint-sun: #2b2617;
+  --tint-rose: #2e1f1f;
+  --tint-peach: #2b221a;
+  --panel: #1f2125;
+  --nav-active: #2b2617;
+  color-scheme: dark;
+}
+
+[data-theme="midnight"] {
+  --backdrop: #0b0d1f;
+  --surface: #141735;
+  --ink: #e9e8ff;
+  --muted: #a3a2c9;
+  --line: #3a3d72;
+  --hairline: #23264d;
+  --accent: #9b7bff;
+  --accent-strong: #b9a2ff;
+  --on-accent: #0b0d1f;
+  --tint-cream: #1c1f45;
+  --tint-sky: #1a2550;
+  --tint-sun: #2a2152;
+  --tint-rose: #33204b;
+  --tint-peach: #22234f;
+  --panel: #1a1d40;
+  --nav-active: #2a2152;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-backdrop: var(--backdrop);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-hairline: var(--hairline);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-on-accent: var(--on-accent, #ffffff);
+  --color-cream: var(--tint-cream);
+  --color-sky: var(--tint-sky);
+  --color-sun: var(--tint-sun);
+  --color-rose: var(--tint-rose);
+  --color-peach: var(--tint-peach);
+  --color-panel: var(--panel);
+  --color-nav-active: var(--nav-active);
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: var(--font-display);
+  /* Handwriting, used on the landing page for headlines and margin notes. */
+  --font-hand: "Kalam", "Patrick Hand", cursive;
+  --font-note: "Patrick Hand", "Kalam", cursive;
+}
+
+html,
+body {
+  background: var(--backdrop);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Signature StudyMate card: crisp ink outline with a soft drop. */
+@utility sm-card {
+  border: 1.5px solid var(--line);
+  border-radius: 1.25rem;
+  box-shadow: 0 2px 0 var(--line);
+}
+
+@utility dashed-x {
+  border-left: 2px dashed var(--line);
+}
+
+:focus-visible {
+  outline: 2.5px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* Printing (planner "Print / Save as PDF"): paper only, no app chrome. */
+@media print {
+  @page { margin: 14mm; }
+  html, body { background: #fff !important; }
+  .no-print { display: none !important; }
+  .avoid-break { break-inside: avoid; }
+}

@@ -1,0 +1,33 @@
+name: Send reminders
+
+# Optional. Vercel can't keep a timer running, so something has to call the reminder endpoint every few
+# minutes. This does it from GitHub for free. It does nothing until you add two repository secrets:
+#   APP_URL      e.g. https://studymate.velonx.in
+#   CRON_SECRET  the same value as CRON_SECRET in Vercel
+# GitHub starts scheduled runs when it can, usually within a few minutes but sometimes 10 or more late,
+# and turns them off after 60 days without repository activity. For on-the-minute reminders use cron-job.org
+# (see DEPLOY-VERCEL.md) and disable this workflow.
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: reminders
+  cancel-in-progress: true
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    env:
+      APP_URL: ${{ secrets.APP_URL }}
+      CRON_SECRET: ${{ secrets.CRON_SECRET }}
+    steps:
+      - name: Call the reminder endpoint
+        if: ${{ env.APP_URL != '' && env.CRON_SECRET != '' }}
+        run: |
+          curl --silent --show-error --fail-with-body --max-time 60 --retry 2 \
+            -X POST -H "Authorization: Bearer ${CRON_SECRET}" "${APP_URL%/}/api/v1/internal/reminders/run"

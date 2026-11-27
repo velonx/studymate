@@ -1,0 +1,1284 @@
+{
+  "format": "studymate-template",
+  "version": 1,
+  "title": "MPSeDC 12-Week Study Planner",
+  "description": "Internship exam prep around office hours: Java, .NET, PHP, QA, Software Engineering and Emerging Technologies over 12 weeks.",
+  "planner_type": "exam",
+  "weeks": 12,
+  "study_rules": "On office days: 45 minutes learning + 45 minutes second subject + 20 minutes questions.\nMorning: 30–45 minutes recalling yesterday's topics.\nSaturday: catch up and strengthen weak subjects.\nSunday: timed practice, analyse errors, and plan the next week.\nFor each topic: understand → write short notes → solve MCQs → revise after 1, 3 and 7 days.\nKeep it sustainable: protect sleep, and use Sunday to review rather than learning everything at once.",
+  "weekly_hours_target": 12,
+  "subjects": [
+    {
+      "key": "s1",
+      "name": "Java",
+      "color": "#FFD66B",
+      "priority": "medium",
+      "difficulty": "medium",
+      "chapters": [],
+      "topics": [
+        {
+          "key": "s1t1",
+          "title": "JDK, JRE, JVM and Java features",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s1t2",
+          "title": "Data types, variables, operators and control flow",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s1t3",
+          "title": "Classes, objects, constructors, static and this",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s1t4",
+          "title": "Encapsulation, inheritance, polymorphism and abstraction",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s1t5",
+          "title": "Interfaces, packages and access modifiers",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s1t6",
+          "title": "Strings, arrays and common APIs",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s1t7",
+          "title": "Exception handling",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s1t8",
+          "title": "Collections and generics",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s1t9",
+          "title": "Multithreading and synchronization",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s1t10",
+          "title": "JDBC and database connectivity",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s1t11",
+          "title": "Spring, Spring Boot, IoC and dependency injection",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s1t12",
+          "title": "REST APIs and Hibernate/JPA basics",
+          "estimated_minutes": 90
+        }
+      ]
+    },
+    {
+      "key": "s2",
+      "name": ".NET",
+      "color": "#F7A072",
+      "priority": "medium",
+      "difficulty": "medium",
+      "chapters": [],
+      "topics": [
+        {
+          "key": "s2t1",
+          "title": ".NET platform and architecture",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s2t2",
+          "title": "CLR, CTS, CLS and assemblies",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s2t3",
+          "title": "C# syntax, data types and operators",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s2t4",
+          "title": "OOP in C# and interfaces",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s2t5",
+          "title": "Exception handling and collections",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s2t6",
+          "title": "Delegates, events and LINQ basics",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s2t7",
+          "title": "ADO.NET and database connectivity",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s2t8",
+          "title": "ASP.NET, MVC and Web API",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s2t9",
+          "title": "Routing and middleware",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s2t10",
+          "title": "Entity Framework and ORM basics",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s2t11",
+          "title": "Dependency injection and configuration",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s2t12",
+          "title": "Garbage collection and deployment",
+          "estimated_minutes": 90
+        }
+      ]
+    },
+    {
+      "key": "s3",
+      "name": "PHP",
+      "color": "#FFB3B3",
+      "priority": "medium",
+      "difficulty": "medium",
+      "chapters": [],
+      "topics": [
+        {
+          "key": "s3t1",
+          "title": "PHP syntax, variables and data types",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s3t2",
+          "title": "Operators, conditions and loops",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s3t3",
+          "title": "Strings and arrays",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s3t4",
+          "title": "Functions, scope and include/require",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s3t5",
+          "title": "GET, POST and superglobals",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s3t6",
+          "title": "Form handling and validation",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s3t7",
+          "title": "Sessions and cookies",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s3t8",
+          "title": "File handling",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s3t9",
+          "title": "OOP in PHP",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s3t10",
+          "title": "PHP and MySQL connectivity / CRUD",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s3t11",
+          "title": "Prepared statements and SQL injection prevention",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s3t12",
+          "title": "JSON, APIs and common built-in functions",
+          "estimated_minutes": 90
+        }
+      ]
+    },
+    {
+      "key": "s4",
+      "name": "Quality Assurance",
+      "color": "#C9B6FF",
+      "priority": "medium",
+      "difficulty": "medium",
+      "chapters": [],
+      "topics": [
+        {
+          "key": "s4t1",
+          "title": "QA vs QC",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s4t2",
+          "title": "Verification vs validation",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s4t3",
+          "title": "Software testing principles",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s4t4",
+          "title": "Test levels: unit, integration, system, acceptance",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s4t5",
+          "title": "Black-box and white-box testing",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s4t6",
+          "title": "Functional and non-functional testing",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s4t7",
+          "title": "Smoke, sanity and regression testing",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s4t8",
+          "title": "Performance and security testing basics",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s4t9",
+          "title": "Test plan, test case and test data",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s4t10",
+          "title": "Defect lifecycle and severity vs priority",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s4t11",
+          "title": "Quality models and standards",
+          "estimated_minutes": 90
+        }
+      ]
+    },
+    {
+      "key": "s5",
+      "name": "Software Engineering",
+      "color": "#A8D8FF",
+      "priority": "medium",
+      "difficulty": "medium",
+      "chapters": [],
+      "topics": [
+        {
+          "key": "s5t1",
+          "title": "Software engineering fundamentals",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s5t2",
+          "title": "SDLC phases and feasibility study",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s5t3",
+          "title": "Waterfall, iterative, spiral and V-model",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s5t4",
+          "title": "Agile principles and Scrum",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s5t5",
+          "title": "Requirements gathering and SRS",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s5t6",
+          "title": "Functional vs non-functional requirements",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s5t7",
+          "title": "Design principles: cohesion and coupling",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s5t8",
+          "title": "UML and software architecture basics",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s5t9",
+          "title": "Project planning, estimation and risk",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s5t10",
+          "title": "Configuration management and documentation",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s5t11",
+          "title": "Software maintenance and deployment",
+          "estimated_minutes": 90
+        }
+      ]
+    },
+    {
+      "key": "s6",
+      "name": "Emerging Technologies",
+      "color": "#9EE0C0",
+      "priority": "medium",
+      "difficulty": "medium",
+      "chapters": [],
+      "topics": [
+        {
+          "key": "s6t1",
+          "title": "Artificial intelligence and machine learning",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s6t2",
+          "title": "Generative AI, NLP and computer vision",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s6t3",
+          "title": "Cloud computing: IaaS, PaaS, SaaS",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s6t4",
+          "title": "Cloud deployment models",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s6t5",
+          "title": "Internet of Things and applications",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s6t6",
+          "title": "Big data and data analytics",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s6t7",
+          "title": "Blockchain and smart contracts",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s6t8",
+          "title": "Cybersecurity and cryptography basics",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s6t9",
+          "title": "Virtualisation, containers and serverless",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s6t10",
+          "title": "Edge computing",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s6t11",
+          "title": "Quantum computing",
+          "estimated_minutes": 90
+        },
+        {
+          "key": "s6t12",
+          "title": "Robotics, AR and VR",
+          "estimated_minutes": 90
+        }
+      ]
+    }
+  ],
+  "week_goals": [
+    {
+      "week": 1,
+      "title": "Foundations",
+      "goal": "Understand the basic language and software concepts; establish your notes system."
+    },
+    {
+      "week": 2,
+      "title": "Programming fundamentals",
+      "goal": "Build confidence with operators, control flow, types and basic output questions."
+    },
+    {
+      "week": 3,
+      "title": "OOP and reusable code",
+      "goal": "Learn the object-oriented concepts and how each language structures code."
+    },
+    {
+      "week": 4,
+      "title": "OOP deeper dive",
+      "goal": "Complete core OOP and consolidate the first month."
+    },
+    {
+      "week": 5,
+      "title": "Exceptions, collections and data",
+      "goal": "Understand error handling, collections and common data structures."
+    },
+    {
+      "week": 6,
+      "title": "Database and connectivity",
+      "goal": "Connect programming concepts with relational databases and persistence."
+    },
+    {
+      "week": 7,
+      "title": "Web and application frameworks",
+      "goal": "Learn the role of common web frameworks, APIs and application layers."
+    },
+    {
+      "week": 8,
+      "title": "Frameworks and quality",
+      "goal": "Consolidate framework knowledge and software quality practices."
+    },
+    {
+      "week": 9,
+      "title": "Integration and advanced concepts",
+      "goal": "Understand how components work together and revisit difficult technical topics."
+    },
+    {
+      "week": 10,
+      "title": "Complete and connect",
+      "goal": "Fill syllabus gaps and practise comparisons, definitions and applications."
+    },
+    {
+      "week": 11,
+      "title": "First full revision",
+      "goal": "Move from learning to retrieval practice and exam-style speed."
+    },
+    {
+      "week": 12,
+      "title": "Final consolidation",
+      "goal": "Identify remaining gaps, revise high-yield facts and establish an exam-ready routine."
+    }
+  ],
+  "tasks": [
+    {
+      "week": 1,
+      "day": 0,
+      "title": "JVM, JRE, JDK; Java features; program structure.",
+      "description": "Week 1 · Foundations — Java",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s1"
+    },
+    {
+      "week": 1,
+      "day": 1,
+      "title": "What is .NET; .NET architecture; CLR, CTS and CLS.",
+      "description": "Week 1 · Foundations — .NET",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s2"
+    },
+    {
+      "week": 1,
+      "day": 2,
+      "title": "PHP introduction, setup, syntax, variables and data types.",
+      "description": "Week 1 · Foundations — PHP",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s3"
+    },
+    {
+      "week": 1,
+      "day": 3,
+      "title": "QA + Software Engineering: QA vs QC; software engineering basics; SDLC overview.",
+      "description": "Week 1 · Foundations — QA + Software Engineering",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s4"
+    },
+    {
+      "week": 1,
+      "day": 4,
+      "title": "AI, ML, cloud computing and IoT: definitions and use cases.",
+      "description": "Week 1 · Foundations — Emerging Technologies",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s6"
+    },
+    {
+      "week": 1,
+      "day": 6,
+      "title": "Review & test: Revise Week 1; make a 30–40 question mixed quiz; note weak areas.",
+      "description": "Week 1 · Foundations — Review & test",
+      "start_time": "10:00:00",
+      "duration_minutes": 210,
+      "priority": "high"
+    },
+    {
+      "week": 2,
+      "day": 0,
+      "title": "Operators, type casting, control statements and loops.",
+      "description": "Week 2 · Programming fundamentals — Java",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s1"
+    },
+    {
+      "week": 2,
+      "day": 1,
+      "title": "C# syntax, variables, data types, operators and control flow.",
+      "description": "Week 2 · Programming fundamentals — .NET",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s2"
+    },
+    {
+      "week": 2,
+      "day": 2,
+      "title": "Operators, conditions, loops, strings and constants.",
+      "description": "Week 2 · Programming fundamentals — PHP",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s3"
+    },
+    {
+      "week": 2,
+      "day": 3,
+      "title": "QA + Software Engineering: Verification vs validation; SDLC phases and feasibility.",
+      "description": "Week 2 · Programming fundamentals — QA + Software Engineering",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s4"
+    },
+    {
+      "week": 2,
+      "day": 4,
+      "title": "Big data, data science, blockchain and cybersecurity basics.",
+      "description": "Week 2 · Programming fundamentals — Emerging Technologies",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s6"
+    },
+    {
+      "week": 2,
+      "day": 6,
+      "title": "Review & test: Practise code tracing, output prediction and 40–50 MCQs.",
+      "description": "Week 2 · Programming fundamentals — Review & test",
+      "start_time": "10:00:00",
+      "duration_minutes": 210,
+      "priority": "high"
+    },
+    {
+      "week": 3,
+      "day": 0,
+      "title": "Classes, objects, constructors, this and static.",
+      "description": "Week 3 · OOP and reusable code — Java",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s1"
+    },
+    {
+      "week": 3,
+      "day": 1,
+      "title": "Classes, objects, constructors, properties and methods.",
+      "description": "Week 3 · OOP and reusable code — .NET",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s2"
+    },
+    {
+      "week": 3,
+      "day": 2,
+      "title": "Functions, arguments, return values, scope and include/require.",
+      "description": "Week 3 · OOP and reusable code — PHP",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s3"
+    },
+    {
+      "week": 3,
+      "day": 3,
+      "title": "QA + Software Engineering: Waterfall, iterative, spiral and Agile models.",
+      "description": "Week 3 · OOP and reusable code — QA + Software Engineering",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s4"
+    },
+    {
+      "week": 3,
+      "day": 4,
+      "title": "Generative AI, NLP, computer vision and responsible AI.",
+      "description": "Week 3 · OOP and reusable code — Emerging Technologies",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s6"
+    },
+    {
+      "week": 3,
+      "day": 6,
+      "title": "Review & test: Compare OOP terminology across Java, C# and PHP; take a sectional test.",
+      "description": "Week 3 · OOP and reusable code — Review & test",
+      "start_time": "10:00:00",
+      "duration_minutes": 210,
+      "priority": "high"
+    },
+    {
+      "week": 4,
+      "day": 0,
+      "title": "Inheritance, polymorphism, abstraction, encapsulation and interfaces.",
+      "description": "Week 4 · OOP deeper dive — Java",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s1"
+    },
+    {
+      "week": 4,
+      "day": 1,
+      "title": "Inheritance, polymorphism, abstract classes, interfaces and access modifiers.",
+      "description": "Week 4 · OOP deeper dive — .NET",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s2"
+    },
+    {
+      "week": 4,
+      "day": 2,
+      "title": "Arrays, indexed/associative/multidimensional arrays and array functions.",
+      "description": "Week 4 · OOP deeper dive — PHP",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s3"
+    },
+    {
+      "week": 4,
+      "day": 3,
+      "title": "QA + Software Engineering: Requirements, SRS, functional and non-functional requirements.",
+      "description": "Week 4 · OOP deeper dive — QA + Software Engineering",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s4"
+    },
+    {
+      "week": 4,
+      "day": 4,
+      "title": "Cloud service models IaaS, PaaS, SaaS; public/private/hybrid cloud.",
+      "description": "Week 4 · OOP deeper dive — Emerging Technologies",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s6"
+    },
+    {
+      "week": 4,
+      "day": 6,
+      "title": "Month 1 checkpoint: Mixed mock; analyse errors; revisit Weeks 1–4 before moving on.",
+      "description": "Week 4 · OOP deeper dive — Month 1 checkpoint",
+      "start_time": "10:00:00",
+      "duration_minutes": 210,
+      "priority": "high"
+    },
+    {
+      "week": 5,
+      "day": 0,
+      "title": "Exception hierarchy, try/catch/finally, throw and throws.",
+      "description": "Week 5 · Exceptions, collections and data — Java",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s1"
+    },
+    {
+      "week": 5,
+      "day": 1,
+      "title": "Exception handling; arrays, strings and collections.",
+      "description": "Week 5 · Exceptions, collections and data — .NET",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s2"
+    },
+    {
+      "week": 5,
+      "day": 2,
+      "title": "Superglobals, GET vs POST, form handling and validation.",
+      "description": "Week 5 · Exceptions, collections and data — PHP",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s3"
+    },
+    {
+      "week": 5,
+      "day": 3,
+      "title": "QA + Software Engineering: Software design basics, cohesion, coupling and UML overview.",
+      "description": "Week 5 · Exceptions, collections and data — QA + Software Engineering",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s4"
+    },
+    {
+      "week": 5,
+      "day": 4,
+      "title": "IoT architecture, sensors, protocols and applications.",
+      "description": "Week 5 · Exceptions, collections and data — Emerging Technologies",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s6"
+    },
+    {
+      "week": 5,
+      "day": 6,
+      "title": "Review & test: Solve scenario-based questions and language output questions.",
+      "description": "Week 5 · Exceptions, collections and data — Review & test",
+      "start_time": "10:00:00",
+      "duration_minutes": 210,
+      "priority": "high"
+    },
+    {
+      "week": 6,
+      "day": 0,
+      "title": "Collections Framework: List, Set, Map; generics and iterators.",
+      "description": "Week 6 · Database and connectivity — Java",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s1"
+    },
+    {
+      "week": 6,
+      "day": 1,
+      "title": "ADO.NET concepts, connection, command, data reader and data adapter.",
+      "description": "Week 6 · Database and connectivity — .NET",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s2"
+    },
+    {
+      "week": 6,
+      "day": 2,
+      "title": "PHP and MySQL: connection, CRUD, prepared statements and SQL basics.",
+      "description": "Week 6 · Database and connectivity — PHP",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s3"
+    },
+    {
+      "week": 6,
+      "day": 3,
+      "title": "QA + Software Engineering: Testing fundamentals; test case, test plan, defect lifecycle.",
+      "description": "Week 6 · Database and connectivity — QA + Software Engineering",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s4"
+    },
+    {
+      "week": 6,
+      "day": 4,
+      "title": "Blockchain, distributed ledger, smart contracts and use cases.",
+      "description": "Week 6 · Database and connectivity — Emerging Technologies",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s6"
+    },
+    {
+      "week": 6,
+      "day": 6,
+      "title": "Review & test: Practise database terminology, SQL basics and 40–50 MCQs.",
+      "description": "Week 6 · Database and connectivity — Review & test",
+      "start_time": "10:00:00",
+      "duration_minutes": 210,
+      "priority": "high"
+    },
+    {
+      "week": 7,
+      "day": 0,
+      "title": "JDBC; Spring basics, IoC, dependency injection and annotations.",
+      "description": "Week 7 · Web and application frameworks — Java",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s1"
+    },
+    {
+      "week": 7,
+      "day": 1,
+      "title": "ASP.NET basics, MVC, Web API, routing and middleware concepts.",
+      "description": "Week 7 · Web and application frameworks — .NET",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s2"
+    },
+    {
+      "week": 7,
+      "day": 2,
+      "title": "Sessions, cookies, file handling and PHP OOP basics.",
+      "description": "Week 7 · Web and application frameworks — PHP",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s3"
+    },
+    {
+      "week": 7,
+      "day": 3,
+      "title": "QA + Software Engineering: Unit, integration, system and acceptance testing.",
+      "description": "Week 7 · Web and application frameworks — QA + Software Engineering",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s4"
+    },
+    {
+      "week": 7,
+      "day": 4,
+      "title": "Cybersecurity: encryption, authentication, authorisation and common threats.",
+      "description": "Week 7 · Web and application frameworks — Emerging Technologies",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s6"
+    },
+    {
+      "week": 7,
+      "day": 6,
+      "title": "Review & test: Compare frameworks, architecture terms and API concepts.",
+      "description": "Week 7 · Web and application frameworks — Review & test",
+      "start_time": "10:00:00",
+      "duration_minutes": 210,
+      "priority": "high"
+    },
+    {
+      "week": 8,
+      "day": 0,
+      "title": "Spring Boot, REST APIs, dependency injection and configuration.",
+      "description": "Week 8 · Frameworks and quality — Java",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s1"
+    },
+    {
+      "week": 8,
+      "day": 1,
+      "title": "Entity Framework basics, ORM, LINQ and dependency injection.",
+      "description": "Week 8 · Frameworks and quality — .NET",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s2"
+    },
+    {
+      "week": 8,
+      "day": 2,
+      "title": "OOP in PHP; inheritance, interfaces, traits and error handling.",
+      "description": "Week 8 · Frameworks and quality — PHP",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s3"
+    },
+    {
+      "week": 8,
+      "day": 3,
+      "title": "QA + Software Engineering: Black-box vs white-box; regression, smoke, sanity and performance testing.",
+      "description": "Week 8 · Frameworks and quality — QA + Software Engineering",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s4"
+    },
+    {
+      "week": 8,
+      "day": 4,
+      "title": "Virtualisation, containers, edge computing and serverless concepts.",
+      "description": "Week 8 · Frameworks and quality — Emerging Technologies",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s6"
+    },
+    {
+      "week": 8,
+      "day": 6,
+      "title": "Month 2 checkpoint: Mixed mock; review all Weeks 5–8; update weak-topic list.",
+      "description": "Week 8 · Frameworks and quality — Month 2 checkpoint",
+      "start_time": "10:00:00",
+      "duration_minutes": 210,
+      "priority": "high"
+    },
+    {
+      "week": 9,
+      "day": 0,
+      "title": "JPA/Hibernate basics, ORM, entity, repository and transactions.",
+      "description": "Week 9 · Integration and advanced concepts — Java",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s1"
+    },
+    {
+      "week": 9,
+      "day": 1,
+      "title": "ASP.NET request lifecycle, authentication, authorisation and deployment basics.",
+      "description": "Week 9 · Integration and advanced concepts — .NET",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s2"
+    },
+    {
+      "week": 9,
+      "day": 2,
+      "title": "Secure PHP: input validation, SQL injection prevention, password hashing.",
+      "description": "Week 9 · Integration and advanced concepts — PHP",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s3"
+    },
+    {
+      "week": 9,
+      "day": 3,
+      "title": "QA + Software Engineering: Agile, Scrum roles/events/artifacts; estimation and project risks.",
+      "description": "Week 9 · Integration and advanced concepts — QA + Software Engineering",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s4"
+    },
+    {
+      "week": 9,
+      "day": 4,
+      "title": "Machine learning lifecycle, supervised/unsupervised learning and evaluation basics.",
+      "description": "Week 9 · Integration and advanced concepts — Emerging Technologies",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s6"
+    },
+    {
+      "week": 9,
+      "day": 6,
+      "title": "Review & test: Take a technical sectional mock and correct every guessed answer.",
+      "description": "Week 9 · Integration and advanced concepts — Review & test",
+      "start_time": "10:00:00",
+      "duration_minutes": 210,
+      "priority": "high"
+    },
+    {
+      "week": 10,
+      "day": 0,
+      "title": "Multithreading, thread lifecycle, synchronization and common Java APIs.",
+      "description": "Week 10 · Complete and connect — Java",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s1"
+    },
+    {
+      "week": 10,
+      "day": 1,
+      "title": "Assemblies, garbage collection, memory management and deployment.",
+      "description": "Week 10 · Complete and connect — .NET",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s2"
+    },
+    {
+      "week": 10,
+      "day": 2,
+      "title": "PHP–database integration revision; APIs, JSON and common built-in functions.",
+      "description": "Week 10 · Complete and connect — PHP",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s3"
+    },
+    {
+      "week": 10,
+      "day": 3,
+      "title": "QA + Software Engineering: Quality models, standards, configuration management and maintenance.",
+      "description": "Week 10 · Complete and connect — QA + Software Engineering",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s4"
+    },
+    {
+      "week": 10,
+      "day": 4,
+      "title": "Quantum computing, robotics, AR/VR and current technology applications.",
+      "description": "Week 10 · Complete and connect — Emerging Technologies",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s6"
+    },
+    {
+      "week": 10,
+      "day": 6,
+      "title": "Gap-filling test: Check official syllabus line by line; study any missing topics.",
+      "description": "Week 10 · Complete and connect — Gap-filling test",
+      "start_time": "10:00:00",
+      "duration_minutes": 210,
+      "priority": "high"
+    },
+    {
+      "week": 11,
+      "day": 0,
+      "title": "Revise all Java notes; 30–40 MCQs and code-output practice.",
+      "description": "Week 11 · First full revision — Java",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s1"
+    },
+    {
+      "week": 11,
+      "day": 1,
+      "title": "Revise all .NET notes; 30–40 MCQs and terminology comparisons.",
+      "description": "Week 11 · First full revision — .NET",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s2"
+    },
+    {
+      "week": 11,
+      "day": 2,
+      "title": "Revise all PHP notes; 30–40 MCQs and code-output practice.",
+      "description": "Week 11 · First full revision — PHP",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s3"
+    },
+    {
+      "week": 11,
+      "day": 3,
+      "title": "QA + Software Engineering: Revise both subjects; 40 mixed MCQs and testing/model comparisons.",
+      "description": "Week 11 · First full revision — QA + Software Engineering",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s4"
+    },
+    {
+      "week": 11,
+      "day": 4,
+      "title": "Revise all emerging-tech notes; 30–40 MCQs.",
+      "description": "Week 11 · First full revision — Emerging Technologies",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s6"
+    },
+    {
+      "week": 11,
+      "day": 6,
+      "title": "Full mock: Attempt a timed full-length mock using the actual paper pattern if confirmed.",
+      "description": "Week 11 · First full revision — Full mock",
+      "start_time": "10:00:00",
+      "duration_minutes": 210,
+      "priority": "high"
+    },
+    {
+      "week": 12,
+      "day": 0,
+      "title": "Java + .NET: Review error notebook, key definitions, APIs, syntax and comparisons.",
+      "description": "Week 12 · Final consolidation — Java + .NET",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s1"
+    },
+    {
+      "week": 12,
+      "day": 1,
+      "title": "PHP + databases: Review syntax, superglobals, sessions, database connectivity and security.",
+      "description": "Week 12 · Final consolidation — PHP + databases",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s3"
+    },
+    {
+      "week": 12,
+      "day": 2,
+      "title": "Review definitions, applications, advantages, limitations and examples.",
+      "description": "Week 12 · Final consolidation — Emerging Technologies",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s6"
+    },
+    {
+      "week": 12,
+      "day": 3,
+      "title": "QA + Software Engineering: Review SDLC, Agile, testing levels/types, defects and quality concepts.",
+      "description": "Week 12 · Final consolidation — QA + Software Engineering",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium",
+      "subject_key": "s4"
+    },
+    {
+      "week": 12,
+      "day": 4,
+      "title": "All subjects: Rapid revision sheets; avoid starting large new topics.",
+      "description": "Week 12 · Final consolidation — All subjects",
+      "start_time": "19:30:00",
+      "duration_minutes": 120,
+      "priority": "medium"
+    },
+    {
+      "week": 12,
+      "day": 6,
+      "title": "Final assessment: Full mock, detailed analysis, then rest and prepare a short last-look sheet.",
+      "description": "Week 12 · Final consolidation — Final assessment",
+      "start_time": "10:00:00",
+      "duration_minutes": 210,
+      "priority": "high"
+    }
+  ],
+  "routine": [
+    {
+      "day_type": "weekday",
+      "start_time": "07:00:00",
+      "end_time": "07:45:00",
+      "title": "Morning recall",
+      "details": "Revise yesterday's notes; flashcards; definitions."
+    },
+    {
+      "day_type": "weekday",
+      "start_time": "09:30:00",
+      "end_time": "18:30:00",
+      "title": "Internship / office",
+      "details": "Focus on work. Optional 5–10 MCQs during a genuine break."
+    },
+    {
+      "day_type": "weekday",
+      "start_time": "18:30:00",
+      "end_time": "19:30:00",
+      "title": "Travel, food, rest",
+      "details": "Recover before study; don't start immediately if tired."
+    },
+    {
+      "day_type": "weekday",
+      "start_time": "19:30:00",
+      "end_time": "20:15:00",
+      "title": "Study block 1",
+      "details": "Learn one topic; write a concise explanation in your own words."
+    },
+    {
+      "day_type": "weekday",
+      "start_time": "20:15:00",
+      "end_time": "20:25:00",
+      "title": "Break",
+      "details": "Walk, stretch, drink water."
+    },
+    {
+      "day_type": "weekday",
+      "start_time": "20:25:00",
+      "end_time": "21:10:00",
+      "title": "Study block 2",
+      "details": "Second subject or topic continuation."
+    },
+    {
+      "day_type": "weekday",
+      "start_time": "21:10:00",
+      "end_time": "21:30:00",
+      "title": "Question practice",
+      "details": "10–15 MCQs / output questions; record mistakes."
+    },
+    {
+      "day_type": "saturday",
+      "title": "Weakest subject",
+      "details": "90 minutes: learn and catch up."
+    },
+    {
+      "day_type": "saturday",
+      "title": "Second subject",
+      "details": "60 minutes."
+    },
+    {
+      "day_type": "saturday",
+      "title": "MCQ practice",
+      "details": "45 minutes: 40–50 MCQs."
+    },
+    {
+      "day_type": "saturday",
+      "title": "Update notes",
+      "details": "20 minutes."
+    },
+    {
+      "day_type": "sunday",
+      "title": "Timed mock / sectional test",
+      "details": "90 minutes."
+    },
+    {
+      "day_type": "sunday",
+      "title": "Analyse every error",
+      "details": "60 minutes; add them to the Mistake Notebook."
+    },
+    {
+      "day_type": "sunday",
+      "title": "Weekly revision",
+      "details": "45 minutes."
+    },
+    {
+      "day_type": "sunday",
+      "title": "Plan next week",
+      "details": "15 minutes; fill in your Weekly Review."
+    }
+  ]
+}

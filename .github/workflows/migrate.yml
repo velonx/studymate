@@ -1,0 +1,33 @@
+name: Migrate database
+
+# Run by hand from the Actions tab after a change that adds a database migration, BEFORE (or right after)
+# deploying it. Needs the repository secret MIGRATION_DATABASE_URL: the Supabase *session* pooler address
+# (port 5432) with the password URL-encoded. The deployed site itself uses the transaction pooler (6543).
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Type "migrate" to run alembic upgrade head on the production database'
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  migrate:
+    if: ${{ inputs.confirm == 'migrate' }}
+    runs-on: ubuntu-latest
+    environment: production
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - name: Upgrade the database
+        env:
+          DATABASE_URL: ${{ secrets.MIGRATION_DATABASE_URL }}
+        run: alembic upgrade head

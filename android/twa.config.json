@@ -1,0 +1,14 @@
+{
+  "_comment": "Single source of truth for the Android app. After editing, run: node scripts/sync-assetlinks.mjs",
+  "appName": "StudyMate",
+  "launcherName": "StudyMate",
+  "packageId": "in.studymate.app",
+  "host": "studymate.velonx.in",
+  "startPath": "/dashboard",
+  "themeColor": "#FFD66B",
+  "navigationColor": "#FFFFFF",
+  "backgroundColor": "#ECECEC",
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "sha256Fingerprints": []
+}

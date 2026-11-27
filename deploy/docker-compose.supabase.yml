@@ -1,0 +1,62 @@
+# Production stack using Supabase PostgreSQL instead of a local database container:
+#   Caddy (HTTPS) -> nginx (web app) -> FastAPI -> Supabase PostgreSQL, plus nightly backups to this server.
+#   cp deploy/.env.production.example deploy/.env   # fill it in, including the "Supabase" block
+#   docker compose -f deploy/docker-compose.supabase.yml --env-file deploy/.env up -d --build
+name: studymate
+
+services:
+  api:
+    build: ../backend
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      ENVIRONMENT: production
+      DATABASE_URL: ${DATABASE_URL:?set DATABASE_URL (the Supabase block) in deploy/.env}
+      FRONTEND_ORIGIN: https://${STUDYMATE_DOMAIN}
+      COOKIE_SECURE: "true"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health')"]
+      interval: 30s
+      retries: 3
+
+  web:
+    build:
+      context: ..
+      dockerfile: frontend/Dockerfile.prod
+      args:
+        VITE_GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+    restart: unless-stopped
+    depends_on: [api]
+
+  caddy:
+    image: caddy:2.8-alpine
+    restart: unless-stopped
+    environment:
+      STUDYMATE_DOMAIN: ${STUDYMATE_DOMAIN:?set STUDYMATE_DOMAIN in deploy/.env}
+    ports: ["80:80", "443:443"]
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+    depends_on: [web]
+
+  backup:
+    image: postgres:17-alpine   # pg_dump must match Supabase's major version (17)
+    restart: unless-stopped
+    # Connection comes from the PG* variables in deploy/.env (host, user, password, sslmode).
+    # Supabase's free plan has no downloadable backups, so this nightly dump is yours.
+    environment:
+      PGHOST: ${PGHOST:?set PGHOST in deploy/.env}
+      PGPORT: ${PGPORT:-5432}
+      PGUSER: ${PGUSER:?set PGUSER in deploy/.env}
+      PGDATABASE: ${PGDATABASE:-postgres}
+      PGPASSWORD: ${PGPASSWORD:?set PGPASSWORD in deploy/.env}
+      PGSSLMODE: require
+      KEEP: "14"
+    entrypoint: ["/bin/sh", "/backup.sh"]
+    volumes:
+      - ./backup.sh:/backup.sh:ro
+      - backups:/backups
+
+volumes:
+  caddy_data:
+  backups:
