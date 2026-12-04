@@ -2,11 +2,13 @@
 
 Usage: python -m app.seed  (login: demo@example.com / studymate123)
 """
+import os
 import random
 from datetime import UTC, datetime, time, timedelta
 
 from sqlalchemy import select
 
+from app.core.config import get_settings
 from app.core.db import SessionLocal
 from app.core.security import hash_password
 from app.models import Planner, Profile, StudyTask, Subject, Topic, User, UserPreferences
@@ -20,6 +22,11 @@ SYLLABUS = {
 
 
 def run() -> None:
+    settings = get_settings()
+    # The demo password is public (README), and this script deletes any existing demo user.
+    if settings.is_production or (not settings.database_url.startswith("sqlite") and os.getenv("STUDYMATE_ALLOW_SEED") != "1"):
+        raise SystemExit("Refusing to seed: this is a production or non-local database. "
+                         "Set STUDYMATE_ALLOW_SEED=1 only for a throwaway database.")
     db = SessionLocal()
     if old := db.scalar(select(User).where(User.email == EMAIL)):
         db.delete(old)

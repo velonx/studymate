@@ -96,6 +96,11 @@ def google_login(body: GoogleIn, response: Response, db: DbSession):
         user = db.scalar(select(User).where(User.email == info["email"].lower()))
         if user:
             user.google_sub = info["sub"]
+            if user.password_hash:
+                # Sign-up doesn't verify email ownership, so whoever set this password may not own the address
+                # (pre-hijacking). Google has verified it: keep the account, drop the password, end old sessions.
+                user.password_hash = None
+                user.session_version += 1
             db.commit()
         else:
             _check_signup(body.accept_terms, body.invite_code)

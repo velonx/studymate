@@ -15,7 +15,8 @@ IST = ZoneInfo("Asia/Kolkata")
 
 class Clock:
     def __init__(self):
-        self.t = datetime.now(UTC)
+        # Mid-morning IST today, so a test that runs over an hour never crosses midnight in the student's day.
+        self.t = datetime.now(IST).replace(hour=10, minute=0, second=0, microsecond=0).astimezone(UTC)
 
     def __call__(self):
         return self.t

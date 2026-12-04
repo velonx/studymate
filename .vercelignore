@@ -10,6 +10,7 @@ __pycache__
 !.env.example
 !.env.vercel.example
 android
-deploy
+deploy/*
+!deploy/security-headers.conf
 backups
 .pytest_cache
