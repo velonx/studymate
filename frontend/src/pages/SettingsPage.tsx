@@ -26,7 +26,7 @@ export function SettingsPage() {
   };
 
   return (
-    <div className="max-w-2xl space-y-6 px-4 py-6 sm:px-7">
+    <div className="mx-auto max-w-2xl space-y-6 px-4 py-6 sm:px-7">
     <form onSubmit={submit} className="space-y-6" onChange={() => setSaved(false)}>
       <section className="sm-card space-y-4 bg-surface p-5">
         <h2 className="font-display text-lg font-bold">Profile</h2>

@@ -47,7 +47,7 @@ export function SupportPage() {
   };
 
   return (
-    <div className="grid max-w-5xl gap-6 px-4 py-6 sm:px-7 xl:grid-cols-[1fr_22rem]">
+    <div className="mx-auto grid max-w-5xl gap-6 px-4 py-6 sm:px-7 xl:grid-cols-[1fr_22rem]">
       <section className="sm-card space-y-4 bg-surface p-5">
         <div>
           <h2 className="font-display text-xl font-bold">Send feedback</h2>

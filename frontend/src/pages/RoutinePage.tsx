@@ -83,7 +83,7 @@ export function RoutinePage() {
   const meta = DAYS.find((d) => d.id === day)!;
 
   return (
-    <div className="max-w-4xl space-y-5 px-4 py-6 sm:px-7">
+    <div className="mx-auto max-w-4xl space-y-5 px-4 py-6 sm:px-7">
       <div>
         <h2 className="font-display text-2xl font-bold lg:hidden">Daily Routine</h2>
         <p className="text-sm text-muted">Plan your day around college or office. Don't cut sleep to follow the clock exactly; move blocks to times that really work for you.</p>

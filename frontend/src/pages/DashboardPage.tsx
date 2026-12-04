@@ -317,7 +317,7 @@ export function DashboardPage() {
     : <>Complete one task today to start a new streak ✨</>;
 
   return (
-    <div className="grid lg:grid-cols-[minmax(0,1fr)_340px]">
+    <div className="grid lg:grid-cols-[minmax(0,1fr)_340px] 2xl:grid-cols-[minmax(0,1fr)_380px]">
       <div className="space-y-5 px-4 py-6 sm:px-7">
         <div className="flex flex-wrap items-center gap-4">
           <h2 className="font-display text-3xl font-extrabold sm:text-4xl">Hello {first}!</h2>

@@ -48,10 +48,10 @@ export function AppLayout() {
   const signOut = () => logout.mutate(undefined, { onSettled: () => navigate("/login") });
 
   return (
-    <div className="min-h-dvh p-0 lg:p-6">
-      <div className="mx-auto flex min-h-dvh max-w-[1440px] overflow-hidden bg-surface lg:min-h-[calc(100dvh-3rem)] lg:rounded-[28px] lg:shadow-[0_20px_60px_-30px_rgba(0,0,0,.35)]">
+    <div className="min-h-dvh p-0 lg:p-3 2xl:p-4">
+      <div className="mx-auto flex min-h-dvh max-w-[2400px] overflow-hidden bg-surface lg:min-h-[calc(100dvh-1.5rem)] lg:rounded-[28px] 2xl:min-h-[calc(100dvh-2rem)] lg:shadow-[0_20px_60px_-30px_rgba(0,0,0,.35)]">
         {/* Sidebar (desktop) */}
-        <aside className="dashed-x order-first hidden w-64 shrink-0 flex-col border-l-0 px-5 py-7 lg:flex" style={{ borderRight: "2px dashed var(--line)" }}>
+        <aside className="dashed-x order-first hidden w-64 shrink-0 flex-col border-l-0 px-5 py-7 lg:flex 2xl:w-72" style={{ borderRight: "2px dashed var(--line)" }}>
           <Logo className="px-2" />
           <div className="mt-8 flex flex-col items-center text-center">
             <Avatar name={me.profile.full_name} src={me.profile.avatar_url} size={64} />
